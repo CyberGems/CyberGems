@@ -10,11 +10,11 @@
 💎 *Local by design, made for quick tasks and deeper workflows.*
 
 [![Website](https://img.shields.io/badge/Website-cybergems.org-0a66c2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://cybergems.org)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
 [![GitHub Org](https://img.shields.io/badge/GitHub-CyberGems-0a66c2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CyberGems)
 
 ![Apps](https://img.shields.io/badge/Apps-10%20Published-00b894?style=flat-square)
-![License](https://img.shields.io/badge/All%20Apps-GPLv3-informational?style=flat-square)
+![License](https://img.shields.io/badge/All%20Apps-GPL--3.0--only-informational?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![No Tracking](https://img.shields.io/badge/Privacy-No%20Tracking-success?style=flat-square)
 ![Profile views](https://komarev.com/ghpvc/?username=CyberGems&label=Profile%20views&color=0a66c2&style=flat-square)
