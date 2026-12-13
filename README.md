@@ -109,6 +109,12 @@ Contributions, bug reports and stars are welcome!
 
 ---
 
+## 📄 License
+
+This profile and the CyberGems texts are available under the terms of the GNU General Public License v3.0 only (GPL-3.0-only). See [LICENSE](LICENSE) for the full license text.
+
+---
+
 <div align="center">
 
 [![Made with Love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)](https://cybergems.org/about)
