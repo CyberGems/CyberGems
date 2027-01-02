@@ -96,6 +96,7 @@ jobs:
               'CyberManager': 'src/CyberManager.UI/Assets/CyberManager.png',
               'CyberNotes': 'assets/icon.png',
               'CyberPaste': 'src-tauri/icons/icon.png',
+              'CyberPDF': 'src/CyberPDF.UI/Assets/CyberPDF.png',
               'CyberSnap': 'src/CyberSnap/Assets/CyberSnap_square.png',
               'CyberTray': 'public/icon.png',
               'CyberViewer': 'assets/icon.png',
@@ -106,7 +107,8 @@ jobs:
               'CyberWall': '🛡️', 'CyberViewer': '💫', 'CyberSnap': '📸',
               'CyberPaste': '📋', 'CyberNotes': '📝', 'CyberFeeds': '📢',
               'CyberClock': '🕐', 'CyberLauncher': '🚀', 'CyberTray': '⚡',
-              'CyberManager': '💻', 'CyberGo': '🗓️', 'CyberFiles': '📁'
+              'CyberManager': '💻', 'CyberGo': '🗓️', 'CyberFiles': '📁',
+              'CyberPDF': '📄'
             };
 
             // La rama por defecto la informa la API. Antes había dos repos
