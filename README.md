@@ -13,7 +13,7 @@
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue?style=for-the-badge&logo=gnu&logoColor=white)](https://www.gnu.org/licenses/gpl-3.0)
 [![GitHub Org](https://img.shields.io/badge/GitHub-CyberGems-0a66c2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CyberGems)
 
-![Apps](https://img.shields.io/badge/Apps-10%20Published-00b894?style=flat-square)
+![Apps](https://img.shields.io/badge/Apps-11%20Published-00b894?style=flat-square)
 ![License](https://img.shields.io/badge/All%20Apps-GPL--3.0--only-informational?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![No Tracking](https://img.shields.io/badge/Privacy-No%20Tracking-success?style=flat-square)
@@ -25,7 +25,7 @@
 
 ### ✨ About
 
-> **CyberGems** is an independent project focused on practical Windows utilities. The suite covers clocks, feeds, launchers, system monitoring, notes, clipboard history, screenshots, shortcuts, image viewing, media player and firewall control. Development is public in each repository, releases are documented in the changelog, and bug reports, ideas and pull requests are welcome.
+> **CyberGems** is an independent project focused on practical Windows utilities. The suite covers PDF reading, clocks, feeds, launchers, system monitoring, notes, clipboard history, screenshots, shortcuts, image viewing, media player and firewall control. Development is public in each repository, releases are documented in the changelog, and bug reports, ideas and pull requests are welcome.
 
 🌐 **Website:** [cybergems.org](https://cybergems.org) &nbsp;|&nbsp; ✉️ **Mail:** hello@cybergems.org &nbsp;|&nbsp; 👨‍💻 **Developer:** [cybergems.org/about](https://cybergems.org/about)
 
@@ -42,6 +42,7 @@
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberManager/main/src/CyberManager.UI/Assets/CyberManager.png" width="32" alt="CyberManager icon"><br>**CyberManager**](https://github.com/CyberGems/CyberManager) | 💻 CyberManager is a Task Manager alternative for Windows with instant search and a compact mode ● Free and open-source. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberNotes/main/assets/icon.png" width="32" alt="CyberNotes icon"><br>**CyberNotes**](https://github.com/CyberGems/CyberNotes) | 📝 CyberNotes is a private note-taking app for Windows with rich text, folders, tabs and floating notes ● Free, open-source and offline. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberPaste/main/src-tauri/icons/icon.png" width="32" alt="CyberPaste icon"><br>**CyberPaste**](https://github.com/CyberGems/CyberPaste) | 📋 CyberPaste is a local clipboard manager for text, code, images, HTML and files ● Free, open-source and private. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| [<img src="https://raw.githubusercontent.com/CyberGems/CyberPDF/main/src/CyberPDF.UI/Assets/CyberPDF.png" width="32" alt="CyberPDF icon"><br>**CyberPDF**](https://github.com/CyberGems/CyberPDF) | 📄 CyberPDF is a fast, lightweight PDF reader for Windows built on PDFium, with tabs, highlights, bookmarks and local search ● Free, open-source and offline. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberSnap/main/src/CyberSnap/Assets/CyberSnap_square.png" width="32" alt="CyberSnap icon"><br>**CyberSnap**](https://github.com/CyberGems/CyberSnap) | 📸 CyberSnap is a screenshot and annotation suite for Windows with OCR, recording, QR codes and a color picker ● Free and open-source. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberTray/main/public/icon.png" width="32" alt="CyberTray icon"><br>**CyberTray**](https://github.com/CyberGems/CyberTray) | ⚡ CyberTray is a Windows shortcut manager with hotspots, system stats, a process manager and a searchable app shelf ● Free and open-source. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [<img src="https://raw.githubusercontent.com/CyberGems/CyberViewer/main/assets/icon.png" width="32" alt="CyberViewer icon"><br>**CyberViewer**](https://github.com/CyberGems/CyberViewer) | 💫 CyberViewer is an image viewer and editor for Windows with an integrated video and audio player ● Free and open-source. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
